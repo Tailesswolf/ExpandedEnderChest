@@ -1,0 +1,12 @@
+name: ExpandedEnderChest
+version: '${project.version}'
+main: com.expandedenderchest.ExpandedEnderChestPlugin
+api-version: '26.1'
+description: Pure native 54-slot Expanded Ender Chest with vanilla stacking, auto-i18n, tiered permissions, and admin audit logging.
+authors:
+  - ExpandedEnderChest
+
+permissions:
+  expandedenderchest.admin:
+    description: Grants permission to view and edit any player's expanded ender chest via /ec see.
+    default: op

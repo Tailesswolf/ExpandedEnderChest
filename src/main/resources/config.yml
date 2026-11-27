@@ -1,0 +1,29 @@
+# ==========================================================
+# ExpandedEnderChest Configuration
+# ==========================================================
+
+# Language & Localization Settings
+# Default locale used for the console, fallback, or when auto-detect-locale is false.
+# Built-in locales: zh_TW, zh_CN, en_US (custom <locale>.yml files in lang/ are also supported).
+default-locale: "zh_TW"
+
+# Automatically detect each player's Minecraft client language via Paper's player.locale() API.
+# Set to false to force default-locale for all players.
+auto-detect-locale: true
+
+# Authorized administrators granted access to /ec see <player>.
+# Managed automatically via:
+#   /ec grant <player> <readonly|edit>
+#   /ec revoke <player>
+#   /ec list
+#
+# Levels:
+#   READONLY - Can inspect other players' expanded ender chests without modifying items.
+#   EDIT     - Can inspect and edit other players' expanded ender chests (all edits are audited).
+#
+# Format:
+# admins:
+#   <player-uuid>:
+#     name: <player-name>
+#     level: READONLY # or EDIT
+admins: {}

@@ -1,0 +1,56 @@
+# ExpandedEnderChest - 简体中文 (zh_CN / zh_SG)
+prefix: "<dark_purple>[ExpandedEnderChest] </dark_purple>"
+
+gui:
+  title:
+    own: "末影箱"
+    see: "<player> 的末影箱"
+
+warning:
+  readonly: "<prefix><red>你只有只读权限（READONLY），无法修改此末影箱！</red>"
+  revoked-closed: "<prefix><red>你的查看权限已被撤销，已强制关闭末影箱。</red>"
+
+command:
+  player-only: "<prefix><red>此指令仅限游戏内玩家执行。</red>"
+  no-permission-see: "<prefix><red>你没有权限使用 /ec see 指令。</red>"
+  op-or-console-only: "<prefix><red>仅限服务器 OP 或控制台可执行此指令。</red>"
+  invalid-player-name: "<prefix><red>无效的玩家名称格式「<player>」。</red>"
+  player-not-found: "<prefix><red>找不到服务器缓存中的玩家「<player>」（玩家需曾登录过服务器，为避免主线程卡顿不进行同步网络查询）。</red>"
+  invalid-level: "<prefix><red>无效的权限等级「<level>」，请使用 readonly 或 edit。</red>"
+  open-failed: "<prefix><red>无法打开该玩家的扩充末影箱（界面打开已被取消或状态无效）。</red>"
+
+  help:
+    header: "<dark_gray>========== <light_purple><bold>ExpandedEnderChest 指令说明</bold></light_purple> ==========</dark_gray>"
+    usage-chest: "<gray>• </gray><aqua>右键点击末影箱方块</aqua><white> — 开启 54 格末影箱</white>"
+    entry-help: "<gray>• </gray><yellow>/ec help</yellow><white> — 显示此说明菜单</white>"
+    entry-see: "<gray>• </gray><yellow>/ec see <玩家名称></yellow><white> — 查看指定玩家的末影箱 </white><level_badge>"
+    entry-grant: "<gray>• </gray><yellow>/ec grant <玩家名称> [readonly/edit]</yellow><white> — 授予管理员查看或编辑权限</white>"
+    entry-revoke: "<gray>• </gray><yellow>/ec revoke <玩家名称></yellow><white> — 移除管理员的查看/编辑权限</white>"
+    entry-list: "<gray>• </gray><yellow>/ec list</yellow><white> — 列出所有已授权的管理员与权限等级</white>"
+    entry-history: "<gray>• </gray><yellow>/ec history <玩家名称></yellow><white> — 查询最近 5 条管理员异动记录</white>"
+
+  see:
+    opened-own: "<prefix><aqua>已打开你自己的 54 格扩充末影箱。</aqua>"
+    opened-other: "<prefix><aqua>正在以 <mode> 查看玩家 <player> 的扩充末影箱。</aqua>"
+    mode-edit: "编辑模式 (EDIT，所有异动将被记录)"
+    mode-readonly: "只读模式 (READONLY)"
+
+  grant:
+    success: "<prefix><green>已授权玩家 <player> (<uuid>) 为 <level> 权限并立即保存。</green>"
+
+  revoke:
+    success: "<prefix><green>已移除玩家 <player> (<uuid>) 的末影箱查看权限并保存。</green>"
+    not-found: "<prefix><red>玩家 <player> 不在 config.yml 的授权名单中。</red>"
+    kicked-notice: "<prefix><red>你的末影箱查看权限已被移除，已强制关闭界面。</red>"
+
+  list:
+    header: "<dark_gray>========== <light_purple><bold>已授权管理员列表 (<count>)</bold></light_purple> ==========</dark_gray>"
+    empty: "<gray>目前 config.yml 中没有任何已授权的管理员。</gray>"
+    entry: "<gray>• </gray><aqua><player></aqua> <level_badge> <dark_gray>(<uuid>)</dark_gray>"
+
+  history:
+    header: "<dark_gray>========== <light_purple><bold><player> 的最近管理员异动记录</bold></light_purple> ==========</dark_gray>"
+    empty: "<gray>该玩家目前没有任何管理员修改记录。</gray>"
+    record-header: "<gold><bold>#<index></bold></gold> <yellow><timestamp></yellow><gray> | 操作者: </gray><aqua><admin></aqua> <dark_gray>(共 <changes> 项格位异动)</dark_gray>"
+    record-line: "<white>   - <summary></white>"
+    record-more: "<dark_gray>   ... 尚有 <remaining> 项异动（详见 <file>）</dark_gray>"

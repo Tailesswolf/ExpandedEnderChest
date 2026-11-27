@@ -1,0 +1,56 @@
+# ExpandedEnderChest - 繁體中文 (zh_TW / zh_HK / zh_MO)
+prefix: "<dark_purple>[ExpandedEnderChest] </dark_purple>"
+
+gui:
+  title:
+    own: "終界箱"
+    see: "<player> 的終界箱"
+
+warning:
+  readonly: "<prefix><red>你只有唯讀權限（READONLY），無法修改此終界箱！</red>"
+  revoked-closed: "<prefix><red>你的查看權限已被撤銷，已強制關閉終界箱。</red>"
+
+command:
+  player-only: "<prefix><red>此指令僅限遊戲內玩家執行。</red>"
+  no-permission-see: "<prefix><red>你沒有權限使用 /ec see 指令。</red>"
+  op-or-console-only: "<prefix><red>僅限伺服器 OP 或控制台可執行此指令。</red>"
+  invalid-player-name: "<prefix><red>無效的玩家名稱格式「<player>」。</red>"
+  player-not-found: "<prefix><red>找不到伺服器快取中的玩家「<player>」（玩家需曾登入過伺服器，為避免主執行緒卡頓不進行同步網路查詢）。</red>"
+  invalid-level: "<prefix><red>無效的權限等級「<level>」，請使用 readonly 或 edit。</red>"
+  open-failed: "<prefix><red>無法開啟該玩家的擴充終界箱（介面開啟已被取消或狀態無效）。</red>"
+
+  help:
+    header: "<dark_gray>========== <light_purple><bold>ExpandedEnderChest 指令說明</bold></light_purple> ==========</dark_gray>"
+    usage-chest: "<gray>• </gray><aqua>右鍵點擊終界箱方塊</aqua><white> — 開啟 54 格終界箱</white>"
+    entry-help: "<gray>• </gray><yellow>/ec help</yellow><white> — 顯示此說明選單</white>"
+    entry-see: "<gray>• </gray><yellow>/ec see <玩家名稱></yellow><white> — 查看指定玩家的終界箱 </white><level_badge>"
+    entry-grant: "<gray>• </gray><yellow>/ec grant <玩家名稱> [readonly/edit]</yellow><white> — 授予管理員查看或編輯權限</white>"
+    entry-revoke: "<gray>• </gray><yellow>/ec revoke <玩家名稱></yellow><white> — 移除管理員的查看/編輯權限</white>"
+    entry-list: "<gray>• </gray><yellow>/ec list</yellow><white> — 列出所有已授權的管理員與權限等級</white>"
+    entry-history: "<gray>• </gray><yellow>/ec history <玩家名稱></yellow><white> — 查詢最近 5 筆管理員異動紀錄</white>"
+
+  see:
+    opened-own: "<prefix><aqua>已開啟你自己的 54 格擴充終界箱。</aqua>"
+    opened-other: "<prefix><aqua>正在以 <mode> 查看玩家 <player> 的擴充終界箱。</aqua>"
+    mode-edit: "編輯模式 (EDIT，所有異動將被記錄)"
+    mode-readonly: "唯讀模式 (READONLY)"
+
+  grant:
+    success: "<prefix><green>已授權玩家 <player> (<uuid>) 為 <level> 權限並立即儲存。</green>"
+
+  revoke:
+    success: "<prefix><green>已移除玩家 <player> (<uuid>) 的終界箱查看權限並儲存。</green>"
+    not-found: "<prefix><red>玩家 <player> 不在 config.yml 的授權名單中。</red>"
+    kicked-notice: "<prefix><red>你的終界箱查看權限已被移除，已強制關閉介面。</red>"
+
+  list:
+    header: "<dark_gray>========== <light_purple><bold>已授權管理員清單 (<count>)</bold></light_purple> ==========</dark_gray>"
+    empty: "<gray>目前 config.yml 中沒有任何已授權的管理員。</gray>"
+    entry: "<gray>• </gray><aqua><player></aqua> <level_badge> <dark_gray>(<uuid>)</dark_gray>"
+
+  history:
+    header: "<dark_gray>========== <light_purple><bold><player> 的最近管理員異動紀錄</bold></light_purple> ==========</dark_gray>"
+    empty: "<gray>該玩家目前沒有任何管理員修改紀錄。</gray>"
+    record-header: "<gold><bold>#<index></bold></gold> <yellow><timestamp></yellow><gray> | 操作者: </gray><aqua><admin></aqua> <dark_gray>(共 <changes> 項格位異動)</dark_gray>"
+    record-line: "<white>   - <summary></white>"
+    record-more: "<dark_gray>   ... 尚有 <remaining> 項異動（詳見 <file>）</dark_gray>"
